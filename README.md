@@ -1,6 +1,6 @@
 # 📝 DotNotesNow
 
-A modern and minimal **Notes Application** built with Reeact , JS ; that allows users to **log in**, **add notes**, and **toggle themes** with a smooth and clean UI.
+A modern and minimal **Notes Application** built with React , JS ; that allows users to **log in**, **add notes**, and **toggle themes** with a smooth and clean UI.
 
 ---
 
